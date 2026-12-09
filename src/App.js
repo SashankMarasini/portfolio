@@ -8,7 +8,7 @@ const CFG={
   email:"sashankm095@gmail.com",
   linkedin:"https://www.linkedin.com/in/sashank-marasini-391998253/",
   github:"https://github.com/SashankMarasini",
-  cv:"assets/Sashank_Marasini_CV.pdf",
+  cv:"assets/Sashank_Marasini_cv.pdf",
   photo:"assets/sashank.jpg",            // put your photo in client/public/assets/
 };
 /* ====================== */
