@@ -2,7 +2,7 @@ import React,{useState,useEffect,useRef} from 'react';
 import htm from 'htm';
 const html=htm.bind(React.createElement);
 
-/* ====== EDIT ME ====== */
+/* ====== EDITME ====== */
 const CFG={
   name:"Sashank Marasini",
   email:"sashankm095@gmail.com",
@@ -11,7 +11,7 @@ const CFG={
   cv:"assets/Sashank_Marasini_CV.pdf",
   photo:"assets/sashank.jpg",            // put your photo in client/public/assets/
 };
-/* ===================== */
+/* ====================== */
 
 const dv=(n,v="original")=>`https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/${n}/${n}-${v}.svg`;
 const SKILLS=[
@@ -98,7 +98,7 @@ function About(){
   return html`<section id="about"><${Rv}>
     <h2>About me</h2><div class="sub">// who is behind the code</div>
     <div class="about">
-      <div class="photo">${ok&&html`<img src=${CFG.photo} alt="Sashank Marasini" onError=${()=>setOk(false)}/>`}<span></span>${ok&&null}<em class="ph">your photo goes here<br/>assets/sashank.jpg</em></div>
+      <div class="photo">${ok&&html`<img src=${CFG.photo} alt="Sashank Marasini" onError=${()=>setOk(false)}/>`}<span>SM</span>${ok&&null}<em class="ph">your photo goes here<br/>assets/sashank.jpg</em></div>
       <div>
         <p>Hi, I’m Sashank, a BSc (Hons) Computing student at Islington College in Kathmandu, studying with London Metropolitan University. I enjoy turning ideas into responsive web apps that are quick to use and easy to maintain.</p>
         <p>My work covers the whole stack: HTML, CSS and JavaScript on the front end, React and Node for MERN projects, and Java, SQL and Oracle for data-heavy back ends. I also like debugging, optimising queries and exploring IoT.</p>
